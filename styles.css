@@ -1,0 +1,110 @@
+
+body {
+    font-family: sans-serif;
+    /* Use a gradient from your color palette */
+    background: linear-gradient(135deg, #A8DEFA, #D0F4E0, #FCF5BF); /* Blue, Mint, Yellow */
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 100%;
+    margin-top: 50px;
+}
+
+h1, h2 {
+    /* A slightly darker, muted color for better readability on headings */
+    color: #5d6d7e; /* Darker Slate Gray */ 
+    text-align: center;
+}
+
+p {
+    color: #777; /* Softer gray for paragraph text */
+    text-align: center;
+}
+
+#start-button, #submit-button {
+    background-color: #FF99C8; /* Soft Pink */
+    color: white; 
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+    display: block;
+    margin: 20px auto 0;
+    transition: background-color 0.3s;
+}
+
+#start-button:hover, #submit-button:hover {
+    background-color: #EBCOFC; /* Lavender on hover */
+    color: #5d6d7e; /* Change text color for better contrast on hover */
+}
+
+.question-group {
+    margin-bottom: 25px;
+    padding: 15px;
+    border: 1px solid #D0F4E0; /* Soft Mint Green border */
+    border-radius: 5px;
+}
+
+.question-group h3 {
+    margin-top: 0;
+    color: #5d6d7e; /* Match main heading color */
+    font-size: 1.1em;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    padding: 10px;
+    background-color: #fcfcfc; /* Very light, almost white */
+    border: 1px solid #EBF2FF; /* Very pale blue border */
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+label:hover {
+    background-color: #D0F4E0; /* Mint Green on hover for selection */
+}
+
+/* Specific styling for results */
+#results-screen {
+    text-align: center;
+    padding: 30px;
+    border-radius: 8px;
+    /* Add a subtle shadow for results screen too */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); 
+}
+
+/* Healthy Result - Use Mint Green or a soft version of it */
+.health-healthy {
+    background-color: #D0F4E0; /* Mint Green */
+    border: 2px solid #A8DEFA; /* Sky Blue border */
+}
+
+/* Urgent Result - Use Soft Pink or a slightly deeper red to signal urgency */
+.health-urgent {
+    background-color: #FF99C8; /* Soft Pink */
+    border: 2px solid #EBCOFC; /* Lavender border */
+    /* You might want a slightly more urgent red if this isn't strong enough */
+    /* border: 2px solid #F08080; */ 
+}
+
+/* Needs Water Result - Use Pale Yellow */
+.health-needs-water {
+    background-color: #FCF5BF; /* Pale Yellow */
+    border: 2px solid #D0F4E0; /* Mint Green border */
+}
+
+#result-heading {
+    font-size: 1.8em;
+}

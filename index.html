@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoTrack</title>
+    <link rel="stylesheet" href="styles.css"> </head>
+<body>
+    <div class="container">
+        
+        <div id="welcome-screen">
+            <h2>Welcome to EcoTrack</h2>
+            <h1 id="tree-name">Loading Tree Name...</h1>
+            <p>Scan the tree and tell us what you observe.</p>
+            <button id="start-button">Start Observation</button>
+        </div>
+
+        <form id="quiz-form" style="display: none;">
+            
+            <input type="hidden" id="tree-id-input" name="tree_id">
+
+            <div class="question-group">
+                <h3>1. What is the colour of the leaves?</h3>
+                <label><input type="radio" name="q1_leaves" value="dark_green" required> Dark Green</label>
+                <label><input type="radio" name="q1_leaves" value="light_green"> Light Green</label>
+                <label><input type="radio" name="q1_leaves" value="dead"> Dried or Dead</label>
+            </div>
+
+            <div class="question-group">
+                <h3>2. How is the soil?</h3>
+                <label><input type="radio" name="q2_soil" value="moist" required> Moist</label>
+                <label><input type="radio" name="q2_soil" value="dry"> Dry</label>
+                <label><input type="radio" name="q2_soil" value="flaky"> Flaky</label>
+            </div>
+
+            <div class="question-group">
+                <h3>3. How is the bark of the tree?</h3>
+                <label><input type="radio" name="q3_bark" value="intact" required> In Tact</label>
+                <label><input type="radio" name="q3_bark" value="chipped"> Chipped</label>
+                <label><input type="radio" name="q3_bark" value="infected"> Infected with Insects</label>
+            </div>
+
+            <button type="submit" id="submit-button">Submit Findings</button>
+        </form>
+
+        <div id="results-screen" style="display: none;">
+            <h2 id="result-heading"></h2>
+            <p id="result-message"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script> </body>
+</html>
